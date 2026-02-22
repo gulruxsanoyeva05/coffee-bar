@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Coffee Delivery - Checkout</title>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/brands.min.css" integrity="sha512-WxpJXPm/Is1a/dzEdhdaoajpgizHQimaLGL/QqUIAjIihlQqlPQb1V9vkGs9+VzXD7rgI6O+UsSKl4u5K36Ydw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+    <!-- Header start -->
+        <nav class="flex  justify-between mx-20 pt-10">
+        <a href="./index.html">
+            <div>
+            <img src="./images/Logo.png" alt="">
+        </div> 
+        </a>
+            <div class="flex  w-50 items-center bg-purple-200 rounded-lg pl-4">
+                <img src="./images/Icon.png" alt="">
+                <h1 class="location">Porto Alegre, RS</h1>
+            </div>
+        <a href="./form.html">
+        <div class="bg-orange-200 p-2 rounded-lg">
+            <span id="span" class="ml-2 text-red-500">2</span> <br>
+                <img class="spanrasm" src="./images/Icon2.png" alt="">      
+        </div>
+    </a>
+    </nav>
+
+
+  <!-- asosiy qism -->
+  <div class="flex  justify-between mx-20 pt-10">
+
+        <div>
+            <h1 class="text-xl font-bold">Complete seu pedido</h1>
+            <div  class="bg-gray-200 p-2 rounded-2xl mt-5"  >
+                <div class="flex gap-2 mt-5 pl-4">
+                    <img class="w-10 h-10" src="./images/Vector (Stroke).png" alt="">
+                    <h1 class="text-xl">Endereço de Entrega <br> <span class="text-md text-gray-500"> Informe o endereço onde deseja receber seu pedido</span></h1>
+                </div>
+                <div class=" h-full my-2 w-[600px] pl-4">
+                    <input id="fio" class="bg-gray-300 rounded-xl p-2 w-[200px]" type="text " placeholder="FIO"><br>
+                    <input id="location" class="bg-gray-300 rounded-xl p-2 w-[560px] my-2" type="text " placeholder="manzil">
+                    <input id="phone" class="bg-gray-300 rounded-xl p-2 w-[200px]" type="text " placeholder="telefon raqam"> <br>
+                    <button onclick="confirmOrder()" class="bg-blue-500 rounded-xl hover:bg-blue-600 text-white p-3 mt-2"><a href="./confirm.html">Tasdiqlash</a></button>
+                </div>  
+            </div>
+        </div>
+
+
+     <div>
+        
+              <h1 class="text-xl font-bold">Coffee Delivery</h1>
+        <div class="bg-gray-200 rounded-xl">
+        
+            <div id="basket" class="bg-gray-200 p-4 rounded-2xl gap-4">
+            
+            </div>
+            <div class="flex justify-between p-4">
+            <h1 class="text-xl">Total de itens</h1>
+            <h1  class="text-xl text-gray-500">R$ <span id="cofe-price"></span></h1>
+            </div>
+            <div class="flex justify-between p-4">
+                <h1 class="text-xl">Entrega</h1>
+                <h1 class="text-xl text-gray-500">R$ 350</h1>
+                </div>
+                <div class="flex justify-between p-4">
+                <h1 class="text-xl">Total</h1>
+                <h1  class="text-xl text-gray-500">R$ <span id="total-price"></span></h1>
+                </div>
+            </div>
+        </div>
+
+  </div>
+
+  <script src="./form.js"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+   
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/brands.min.css" integrity="sha512-WxpJXPm/Is1a/dzEdhdaoajpgizHQimaLGL/QqUIAjIihlQqlPQb1V9vkGs9+VzXD7rgI6O+UsSKl4u5K36Ydw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="flex">
+        <div class="w-[300px] border-2  h-screen text-center">
+            <div>
+                <button onclick="handleOrders()" id="ordersBtn" class="w-40 h-20 border-2 mt-20 rounded-lg text-4xl">Orders</button>
+            </div>
+            <div>
+                <button onclick="handleProducts()" id="productsBtn" class="w-40 h-20 border-2 mt-20 rounded-lg text-4xl">Products</button>
+            </div>
+        </div>
+        <div class="w-full">
+            <div class="flex items-center border-2 w-full justify-between px-12">
+                <h1 class="text-4xl font-bold">Our Products</h1>
+                <button class="w-40 h-12 border-2 rounded-lg text-2xl bg-blue-500 text-white">Qo'shish</button>
+            </div>
+            <div class="flex justify-between">
+                <div>
+                    <table class="table mt-20 mx-20">
+                        <thead>
+                          <tr class="border-2 px-2 py-4">
+                                <th class="text-4xl font-bold px-2">Id</th>
+                                <th class="text-4xl font-bold px-2">Image</th>
+                                <th class="text-4xl font-bold px-2">Name</th>
+                                <th class="text-4xl font-bold px-2">Price</th>
+                                <th class="text-4xl font-bold px-2 "></th>
+                          </tr>
+                        </thead>
+                        <tbody id="product-table">
+                        </tbody>
+                    </table>
+                </div>
+                <div class="border-2  relative">
+                    <input id="cofe-name" class="border-2 my-2 px-2" placeholder="product name" type="text">
+                    <input id="cofe-description" class="border-2 my-2 px-2" placeholder="Product description" type="text">
+                    <input id="cofe-price" class="border-2 my-2 px-2" class="border-2 my-8" placeholder="product price" type="number">
+                    <select id="cofe-select" class="border-2 my-2 px-2" >
+                    </select>
+                    <button onclick="handleSaveCofe()" class=" border-2 rounded-lg text-xl p-2 bg-blue-500 text-white">Saqlash</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<div>
+    <table>
+        <th>
+            <tr>name</tr>
+            <tr>manzil</tr>
+            <tr>phone</tr>
+        </th>
+        <tbody id="ordersTable">
+            <th>
+                <td></td>
+                <td></td>
+                <td></td>
+            </th>
+        </tbody>
+    </table>
+</div>
+
+  <script src="./admin.js"></script>
+</body>
+</html>
